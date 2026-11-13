@@ -1,0 +1,14 @@
+.env
+*.db
+*.sqlite
+*.sqlite3
+temp_files/*
+!temp_files/.gitkeep
+__pycache__/
+*.py[cod]
+venv/
+env/
+.venv/
+.vscode/
+.idea/
+*.log
